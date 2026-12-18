@@ -57,7 +57,6 @@ export const profileConfig: ProfileConfig = {
 	name: "Pochi Lucky",
 	bio: "狗狗观察记录",
 	links: [
-		
 		{
 			name: "Steam",
 			icon: "fa6-brands:steam",
