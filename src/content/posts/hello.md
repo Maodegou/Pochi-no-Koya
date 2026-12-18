@@ -2,7 +2,7 @@
 title: 第一篇
 description: 博客开张
 date: 2026-12-18
-published: true
+published: 2026-12-18
 ---
 
 你好，世界。
